@@ -1,0 +1,199 @@
+.Review {
+    height:100vh;
+    width: 100%;
+   background: #f0f0cc;
+background: linear-gradient(192deg, rgb(240, 226, 204) 0%, #d7d7acd1 88%);
+}
+
+.rev-head{
+    margin-left: 620px;
+    font-size: xx-large;
+    text-decoration:underline;
+}
+
+.rev-desc{
+    margin:30px 20px ;
+    font-size: 21px;
+}
+.rev-cards{
+    padding: 20px;
+    /* margin: 0px 40px 0px 50px;
+    gap: 20px;
+    margin-left: 20px; */
+    display: inline-flex;
+    
+}
+.rev-card{
+    background: #e8df97;
+background: radial-gradient(circle, rgba(232, 223, 151, 1) 37%, rgba(227, 202, 157, 1) 71%);
+    border: 2px solid black;
+    border-radius: 9px;
+    height: 380px;
+    width: 340px;
+    margin:0px 70px;
+    box-shadow: 2px 2px 9px black;
+    /* transition: all 0.3s ease; */
+   transition:  transform 0.2s ease, background-color 0.2s ease;
+    
+}
+.rev-card:hover{
+     transform: scale(1.1) translateY(-10px);
+     box-shadow: black 5px 15px 20px;
+}
+    
+
+.rev-card-avatar {
+    width: 150px;
+    height: 150px;
+    margin: 8px auto 0;
+    overflow: hidden;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.rev-card-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.rev-card h2{
+    padding: 0px 80px 0px 90px;
+}
+.rev-card p{
+    padding: 0px 9px  0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+.rev-btn{
+    margin: 40px 0px 0px 600px;
+    padding: 17px 90px;
+    border-radius: 24px;
+    font-size: 25px;
+    box-shadow: 2px 2px 9px black;
+    
+}
+.rev-btn:hover{
+    background-color: silver;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .Review {
+    height: auto;
+    min-height: 100vh;
+    padding-bottom: 40px;
+  }
+  .rev-head {
+    margin-left: 200px;
+    font-size: x-large;
+  }
+  .rev-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .rev-card {
+    margin: 0 20px 20px;
+  }
+  .rev-btn {
+    margin: 30px auto 0;
+    display: block;
+  }
+}
+
+@media (max-width: 992px) {
+  .rev-head {
+    margin-left: 80px;
+    font-size: large;
+  }
+  .rev-desc {
+    font-size: 18px;
+    margin: 20px 16px;
+  }
+  .rev-card {
+    width: 300px;
+    height: 360px;
+    margin: 0 15px 20px;
+  }
+  .rev-card-avatar {
+    width: 130px;
+    height: 130px;
+  }
+  .rev-card h2 {
+    padding: 0 70px 0;
+  }
+  .rev-card p {
+    font-size: 18px;
+  }
+  .rev-btn {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 14px 60px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .rev-head {
+    margin-left: 0;
+    text-align: center;
+    font-size: 1.5rem;
+  }
+  .rev-desc {
+    font-size: 16px;
+    text-align: center;
+    margin: 16px 12px;
+  }
+  .rev-cards {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+  }
+  .rev-card {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    min-height: 340px;
+    margin: 0 0 20px;
+  }
+  .rev-card-avatar {
+    width: 120px;
+    height: 120px;
+  }
+  .rev-card h2 {
+    padding: 0 20px 0;
+  }
+  .rev-card p {
+    font-size: 16px;
+    padding: 0 12px;
+  }
+  .rev-btn {
+    padding: 12px 50px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Review {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .rev-head {
+    font-size: 1.25rem;
+  }
+  .rev-desc {
+    font-size: 14px;
+  }
+  .rev-card {
+    max-width: 100%;
+  }
+  .rev-card-avatar {
+    width: 100px;
+    height: 100px;
+  }
+  .rev-btn {
+    padding: 10px 40px;
+    font-size: 16px;
+  }
+}

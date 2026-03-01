@@ -1,0 +1,224 @@
+.Hero-section {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 40px;
+    background: linear-gradient(
+    135deg,
+    #0F172A 0%,
+    #111827 50%,
+    #1E3A8A 100%
+  );
+  color: #F9FAFB;
+
+}
+
+.Hero-left {
+    flex: 1;
+    margin-top: 100px;
+    margin-left: 20vh;
+
+}
+
+.Hero-right {
+    width: 400px;
+    height: 500px;
+    margin-top: 220px;
+    margin-right: 100px;
+
+    background: 
+        radial-gradient(circle at 50% 20%, rgba(59,130,246,0.25), transparent 60%),
+        url('../../assets/home.png') no-repeat center center;
+
+    background-size: cover;
+
+    border-radius: 16px;
+
+    /* Remove hard border */
+    border: none;
+
+    /* Soft glowing shadow instead of black */
+    box-shadow: 
+        0 0 40px rgba(59,130,246,0.4),
+        0 20px 60px rgba(0,0,0,0.6);
+
+    /* Makes it blend better */
+    overflow: hidden;
+}
+
+
+.Hero-left h1 {
+    margin-left: 80px;
+    font-size: 43px;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underline 2px black;
+}
+
+.Hero-left h3 {
+    margin-left: 130px;
+    font-size: 27px;
+    text-decoration: underline 2px black;
+}
+
+.Hero-left p {
+    margin: 50px 100px 20px 50px;
+    font-size: 22px;
+}
+
+.btn {
+    height: 50px;
+    width: 200px;
+    background-color: rgb(227, 226, 211);
+    border-radius: 30px;
+    margin: 20px 260px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 750;
+    margin-top: 30px;
+    border: 3px solid black;
+    box-shadow: black 2px 2px 8px;
+    /*first for color, second for right, third for down, fourth for blur */
+
+}
+
+.btn:hover {
+
+    background-color: rgb(178, 120, 106);
+    color: white;
+
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .Hero-section {
+    height: auto;
+    min-height: 100vh;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-bottom: 40px;
+  }
+  .Hero-left {
+    margin-left: 8vw;
+    margin-top: 80px;
+  }
+  .Hero-right {
+    width: 320px;
+    height: 400px;
+    margin-top: 40px;
+    margin-right: 40px;
+  }
+  .Hero-left h1 {
+    margin-left: 40px;
+    font-size: 36px;
+  }
+  .Hero-left h3 {
+    margin-left: 80px;
+    font-size: 22px;
+  }
+  .Hero-left p {
+    margin: 30px 60px 20px 30px;
+    font-size: 18px;
+  }
+  .btn {
+    margin: 20px 120px 20px 50px;
+    font-size: 18px;
+    width: 180px;
+    height: 46px;
+  }
+}
+
+@media (max-width: 992px) {
+  .Hero-section {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+  .Hero-left {
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 0;
+    max-width: 100%;
+  }
+  .Hero-right {
+    margin: 20px auto;
+    margin-right: auto;
+    width: 280px;
+    height: 350px;
+  }
+  .Hero-left h1 {
+    margin-left: 20px;
+    font-size: 30px;
+  }
+  .Hero-left h3 {
+    margin-left: 40px;
+    font-size: 20px;
+  }
+  .Hero-left p {
+    margin: 20px 20px 16px 20px;
+    font-size: 16px;
+  }
+  .btn {
+    margin: 16px 20px 16px 20px;
+    font-size: 16px;
+    width: 160px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Hero-section {
+    padding-top: 70px;
+  }
+  .Hero-left h1 {
+    font-size: 24px;
+    margin-left: 10px;
+  }
+  .Hero-left h3 {
+    font-size: 17px;
+    margin-left: 20px;
+  }
+  .Hero-left p {
+    font-size: 15px;
+    margin: 16px 12px 12px 12px;
+  }
+  .Hero-right {
+    width: 240px;
+    height: 300px;
+  }
+  .btn {
+    font-size: 15px;
+    width: 140px;
+    height: 42px;
+    margin: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Hero-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .Hero-left h1 {
+    font-size: 20px;
+  }
+  .Hero-left h3 {
+    font-size: 15px;
+  }
+  .Hero-left p {
+    font-size: 14px;
+  }
+  .Hero-right {
+    width: 200px;
+    height: 260px;
+    max-width: 100%;
+  }
+}
+
+
+
+
+

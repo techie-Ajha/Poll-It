@@ -1,0 +1,17 @@
+/* Responsive: no horizontal scroll on any screen, content/styling unchanged */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+body, #root {
+  min-height: 100vh;
+}
+@media (max-width: 1200px) {
+  body, #root {
+    height: auto;
+  }
+}
